@@ -1,0 +1,6 @@
+= c1L3 mediawiki =
+<b id="c1L3raw" title='a"b' onclick=alert(1)>raw</b><img src=x onerror=alert(1)><span class="js-foo" style="x:y" data-x=1>s</span>
+[https://example.com/"onmouseover="y desc "q"] [[File:a.png|alt=a" x|cap]]
+<nowiki><b>x</b></nowiki> <pre>"q"</pre> <math>x"y</math>
+
+[[Home]] [[Rst|c1L3"x]]
