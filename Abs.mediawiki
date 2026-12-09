@@ -1,0 +1,1 @@
+<img src="/c1L3-abs?x=1"> <img src="../c1L3-rel"> <img src="//c1l3.invalid/p"> <img src="https://c1l3.invalid/q"> <a href="/c1L3-a">a</a> <a href="../c1L3-b">b</a>
